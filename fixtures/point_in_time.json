@@ -1,0 +1,57 @@
+{
+  "provenance": {
+    "dataset_id": "factorlab-synthetic-v1",
+    "source": "Project-owned synthetic fixture; no live market data",
+    "license": "CC0-1.0",
+    "retrieved_at": "2026-01-20T00:00:00Z",
+    "schema_version": "factorlab.observations.v1"
+  },
+  "observations": [
+    {
+      "security_id": "ALPHA",
+      "event_at": "2025-12-31T00:00:00Z",
+      "available_at": "2026-01-05T00:00:00Z",
+      "revision": 0,
+      "close": "10.00",
+      "shares_outstanding": "100.00",
+      "book_equity": "500.00"
+    },
+    {
+      "security_id": "ALPHA",
+      "event_at": "2025-12-31T00:00:00Z",
+      "available_at": "2026-01-15T00:00:00Z",
+      "revision": 1,
+      "close": "10.00",
+      "shares_outstanding": "100.00",
+      "book_equity": "900.00"
+    },
+    {
+      "security_id": "BETA",
+      "event_at": "2025-12-31T00:00:00Z",
+      "available_at": "2026-01-04T00:00:00Z",
+      "revision": 0,
+      "close": "20.00",
+      "shares_outstanding": "50.00",
+      "book_equity": "400.00"
+    },
+    {
+      "security_id": "GAMMA",
+      "event_at": "2025-12-31T00:00:00Z",
+      "available_at": "2026-01-06T00:00:00Z",
+      "revision": 0,
+      "close": "8.00",
+      "shares_outstanding": "100.00",
+      "book_equity": "240.00"
+    },
+    {
+      "security_id": "MISSING",
+      "event_at": "2025-12-31T00:00:00Z",
+      "available_at": "2026-01-03T00:00:00Z",
+      "revision": 0,
+      "close": "12.00",
+      "shares_outstanding": "90.00",
+      "book_equity": null
+    }
+  ]
+}
+
