@@ -20,3 +20,8 @@ and prevent binary representation noise from becoming a ranking tie-break.
 Correct time joins do not make the universe representative. Survivorship, delistings, corporate actions,
 vendor corrections and biased missingness remain milestone-level requirements before any return evaluation.
 
+## Why refuse a portfolio return when one constituent is missing?
+
+Dropping the missing name changes both the universe and denominator after observing data availability. That
+can create survivorship bias. Returning `insufficient_evidence` makes the research limitation visible and
+forces any future imputation rule to be explicit and versioned.

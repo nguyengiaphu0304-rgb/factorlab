@@ -14,6 +14,9 @@
 - Delisting returns and missing-return states.
 - Recorded permissively licensed adapter boundary.
 
+Implemented in the synthetic core: effective-dated membership, split/dividend arithmetic, delisting outcomes,
+fail-closed missing-return policy, canonical lineage, and replay. Live/recorded adapters remain future work.
+
 ## v0.3 evaluation
 
 - Purged expanding-window evaluation.
@@ -26,4 +29,3 @@
 - Reproducible package artifacts and checksums.
 - Recovery/support matrix and residual-risk review.
 - Publication checklist and verified public release.
-
