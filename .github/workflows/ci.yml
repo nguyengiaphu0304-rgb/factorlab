@@ -32,7 +32,14 @@ jobs:
       - run: python scripts/returns_demo.py --verify
       - run: python scripts/evaluation_demo.py
       - run: python scripts/evaluation_demo.py --verify
-      - run: python -m build
-      - run: python -m pip install --no-index --no-deps --target /tmp/factorlab-wheel dist/*.whl
-      - run: PYTHONPATH=/tmp/factorlab-wheel python -c "import factorlab; print(factorlab.__version__)"
-      - run: pip-audit --path /tmp/factorlab-wheel
+      - run: python scripts/release_evidence.py --output-dir evidence/v1.0.0 --verify
+      - run: python scripts/release_verify.py --output-dir release-artifacts
+      - run: python -m pip check
+      - run: python -m pip install --no-index --no-deps --target /tmp/factorlab-audit release-artifacts/*.whl
+      - run: pip-audit --path /tmp/factorlab-audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: factorlab-v1.0.0-python-${{ matrix.python-version }}
+          path: release-artifacts/
+          if-no-files-found: error
+          retention-days: 14

@@ -33,3 +33,7 @@ canonical lineage and independent replay. Capacity and multiple-testing correcti
 - Reproducible package artifacts and checksums.
 - Recovery/support matrix and residual-risk review.
 - Publication checklist and verified public release.
+
+Release-candidate implementation is complete. Publication remains gated on an annotated `v1.0.0`
+tag at the verified merge commit, a non-prerelease GitHub Release, attachment of the exact CI wheel,
+canonical sdist and `SHA256SUMS`, and an independent download/checksum verification.
