@@ -12,3 +12,6 @@ FactorLab treats time and lineage as domain data, not metadata added after a res
 The report hashes all supplied records, including future-ineligible records, so removal of an inconvenient
 late revision changes lineage even when the as-of scores remain identical.
 
+The v0.2 return boundary is separate from factor scoring. Membership intervals determine the formation
+universe, while terminal records carry split, dividend, price, availability, and delisting states. A policy
+hash records equal weighting and fail-closed missingness. No partial portfolio return is emitted.

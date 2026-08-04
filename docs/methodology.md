@@ -18,8 +18,13 @@ Missing inputs do not disappear. They produce a structured exclusion and remain 
 than three eligible securities produces `insufficient_evidence`; the scores remain available for debugging but
 must not be interpreted as a credible cross-sectional research result.
 
+For returns, membership intervals are half-open: `effective_from <= formation_date < effective_to`.
+Membership must also have been announced by `evaluation_as_of`. Ordinary total return is
+`((end_price * split_factor) + cash_dividend) / start_price - 1`. A delisting return is an explicit
+terminal alternative. Missing terminal evidence blocks the equal-weight aggregate instead of shrinking
+its denominator.
+
 ## Claims not made
 
 The fixture has no returns. FactorLab therefore reports no alpha, Sharpe ratio, statistical significance,
 portfolio performance, or investment recommendation.
-
