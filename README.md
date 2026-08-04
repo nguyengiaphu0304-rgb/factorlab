@@ -1,11 +1,14 @@
 # FactorLab
 
-FactorLab is an educational, provenance-first toolkit for point-in-time factor research. The v0.3
+FactorLab is an educational, provenance-first toolkit for point-in-time factor research. The v1.0
 foundation builds a cross-sectional book-to-market snapshot using only records that were available
 at the requested decision instant. Late restatements cannot rewrite earlier snapshots, missing inputs
 remain visible as exclusions, and every canonical report is bound to input and provenance SHA-256.
 
 It is not financial advice, a return backtest, an alpha claim, or production trading software.
+
+Version 1.0 is a reproducible release of the bounded synthetic research core. The package remains
+classified as Beta: a stable release artifact is not evidence of production trading readiness.
 
 ## Why this is different from a stock screener
 
@@ -34,6 +37,8 @@ python scripts/demo.py
 python scripts/demo.py --verify
 python scripts/returns_demo.py --verify
 python scripts/evaluation_demo.py --verify
+python scripts/release_evidence.py --output-dir evidence/v1.0.0 --verify
+python scripts/release_verify.py --output-dir release-artifacts
 factorlab fixtures/point_in_time.json --as-of 2026-01-10T00:00:00Z --output report.json
 ```
 
@@ -64,14 +69,15 @@ pytest
 python scripts/demo.py --verify
 python scripts/returns_demo.py --verify
 python scripts/evaluation_demo.py --verify
-python -m build
+python scripts/release_evidence.py --output-dir evidence/v1.0.0 --verify
+python scripts/release_verify.py --output-dir release-artifacts
 python -m pip check
 pip-audit
 ```
 
 ## Limitations
 
-v0.3 implements one factor and deterministic synthetic walk-forward evidence. It does not yet provide
+v1.0 implements one factor and deterministic synthetic walk-forward evidence. It does not provide
 identifier mapping, exchange calendars, live data adapters, capacity/market-impact models, risk adjustment,
 multiple-testing correction, signing, or authenticated provenance. Costs are linear assumptions rather than
 liquidity estimates. SHA-256 detects changed bytes but does not authenticate the publisher. Thirty synthetic
@@ -82,4 +88,8 @@ folds and a bootstrap interval do not establish validity, representativeness, al
 - v0.1: point-in-time snapshot, explicit exclusions, canonical lineage.
 - v0.2: time-varying universe membership, corporate actions, delisting and missing-return policy.
 - v0.3: purged walk-forward portfolios, costs, benchmark comparison, uncertainty and sensitivity (complete).
-- v1.0: reproducible release evidence and documented residual-risk review.
+- v1.0: reproducible release evidence and documented residual-risk review (release candidate complete).
+
+See [`docs/release-demo.md`](docs/release-demo.md) and the
+[`v1.0.0 release notes`](docs/releases/v1.0.0.md). Publication is a separate manual gate; the
+repository does not claim a public release until the verified tag and attached artifacts resolve.
