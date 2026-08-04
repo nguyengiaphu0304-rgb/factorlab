@@ -24,6 +24,10 @@ fail-closed missing-return policy, canonical lineage, and replay. Live/recorded 
 - Transaction costs and capacity sensitivity.
 - Benchmark, uncertainty and multiple-testing caveats.
 
+Implemented with explicit calendar-day lags, fail-closed complete folds, equal-weight turnover including
+entry/liquidation, linear cost sensitivity, paired benchmark evidence, a deterministic bootstrap interval,
+canonical lineage and independent replay. Capacity and multiple-testing correction remain explicit limits.
+
 ## v1.0 release
 
 - Reproducible package artifacts and checksums.
